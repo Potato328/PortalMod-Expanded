@@ -1,5 +1,6 @@
 package com.potato328.portalmodexpanded;
 
+import com.potato328.portalmodexpanded.block.APModBlocks;
 import com.potato328.portalmodexpanded.block.ModBlocks;
 import com.potato328.portalmodexpanded.client.ClientEventHandler;
 import com.potato328.portalmodexpanded.client.renderer.CameraP2TER;
@@ -11,6 +12,7 @@ import com.potato328.portalmodexpanded.tileentity.ModTileEntities;
 import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.renderer.RenderTypeLookup;
 import net.minecraftforge.common.MinecraftForge;
+import net.minecraftforge.fml.ModList;
 import net.minecraftforge.fml.client.registry.ClientRegistry;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.event.lifecycle.*;
@@ -40,7 +42,10 @@ public class PortalModExpanded {
         //MinecraftForge.EVENT_BUS.register(new DecalTextureStitchHandler());
         ModTileEntities.TILE_ENTITY.register(eventBus);
 
-
+        //ApertureProps Specific
+        if(ModList.get().isLoaded("apertureprops")) {
+            APModBlocks.register(eventBus);
+        }
 
     }
 
@@ -105,6 +110,12 @@ public class PortalModExpanded {
 
             //RenderTypeLookup.setRenderLayer(ModBlocks.P1_LUNECAST_LIGHT.get(), RenderType.translucent());
             RenderTypeLookup.setRenderLayer(ModBlocks.SINGLE_CHAMBER_LIGHT_BLACKPLATE.get(), RenderType.translucent());
+
+            //ApertureProps Specific
+            if(ModList.get().isLoaded("apertureprops")) {
+                RenderTypeLookup.setRenderLayer(APModBlocks.RUSTY_ADVANCED_FRAME.get(), RenderType.cutout());
+                RenderTypeLookup.setRenderLayer(APModBlocks.VINTAGE_ADVANCED_FRAME.get(), RenderType.cutout());
+            }
 
             ClientRegistry.bindTileEntityRenderer(ModTileEntities.CAMERA_P2.get(), CameraP2TER::new);
             ClientRegistry.bindTileEntityRenderer(ModTileEntities.SINGLE_AUTOPORTAL.get(), SingleAutoPortalTER::new);

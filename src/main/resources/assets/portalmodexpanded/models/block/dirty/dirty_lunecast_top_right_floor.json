@@ -1,8 +1,0 @@
-{
-  "parent": "portalmod:block/cube_corner_floor",
-  "textures": {
-    "top": "portalmodexpanded:block/1/ab_panel_top_right_c",
-    "bottom": "portalmodexpanded:block/1/ab_ceiling_top_left_c",
-    "side": "portalmodexpanded:block/1/ab_c"
-  }
-}

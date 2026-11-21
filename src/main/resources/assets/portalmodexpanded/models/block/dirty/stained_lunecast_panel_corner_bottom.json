@@ -1,0 +1,9 @@
+{
+  "parent": "portalmod:block/cube_corner_bottom",
+  "textures": {
+    "bottom": "portalmodexpanded:block/dirty/dirty_lunecast_tiles",
+    "back": "portalmodexpanded:block/dirty/stained_lunecast_panel_bottom",
+    "left": "portalmodexpanded:block/dirty/stained_lunecast_panel_bottom_left",
+    "right": "portalmodexpanded:block/dirty/stained_lunecast_panel_bottom_right"
+  }
+}
