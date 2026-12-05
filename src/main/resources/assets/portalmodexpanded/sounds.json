@@ -1,0 +1,34 @@
+{
+  "block.vintage_chamber_door.open": {
+    "subtitle": "subtitles.block.chamber_door.open",
+    "sounds": ["portalmodexpanded:vintage_chamber_door_open"]
+  },
+  "block.vintage_chamber_door.close": {
+    "subtitle": "subtitles.block.chamber_door.close",
+    "sounds": ["portalmodexpanded:vintage_chamber_door_close"]
+  },
+  "block.vintage_cube_dropper.open": {
+    "subtitle": "subtitles.block.cube_dropper.open",
+    "sounds": ["portalmodexpanded:vintage_cube_dropper_open"]
+  },
+  "block.vintage_cube_dropper.close": {
+    "subtitle": "subtitles.block.cube_dropper.close",
+    "sounds": ["portalmodexpanded:vintage_cube_dropper_close"]
+  },
+  "block.vintage_super_button.press": {
+    "subtitle": "subtitles.block.super_button.press",
+    "sounds": ["portalmodexpanded:vintage_super_button_press"]
+  },
+  "block.vintage_super_button.depress": {
+    "subtitle": "subtitles.block.super_button.depress",
+    "sounds": ["portalmodexpanded:vintage_super_button_depress"]
+  },
+  "block.vintage_standing_button.press": {
+    "subtitle": "subtitles.block.button.activate",
+    "sounds": ["portalmodexpanded:vintage_standing_button_press"]
+  },
+  "block.vintage_standing_button.depress": {
+    "subtitle": "subtitles.block.button.deactivate",
+    "sounds": ["portalmodexpanded:vintage_standing_button_depress"]
+  }
+}

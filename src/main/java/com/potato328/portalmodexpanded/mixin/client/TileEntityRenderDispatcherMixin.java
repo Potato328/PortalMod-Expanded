@@ -17,9 +17,7 @@ public class TileEntityRenderDispatcherMixin {
     @Inject(method = "getRenderer", at = @At("HEAD"), cancellable = true)
     private <T extends TileEntity> void portalmodexpanded$getRenderer(T te, CallbackInfoReturnable<TileEntityRenderer<T>> cir) {
         if(te instanceof VintageCubeDropperTileEntity) {
-            if(vintageCubeDropperTERInstance == null) {
-                vintageCubeDropperTERInstance = new VintageCubeDropperTER((TileEntityRendererDispatcher) (Object) this);
-            }
+            if(vintageCubeDropperTERInstance == null) vintageCubeDropperTERInstance = new VintageCubeDropperTER((TileEntityRendererDispatcher) (Object) this);
             cir.setReturnValue((TileEntityRenderer<T>) vintageCubeDropperTERInstance);
         }
     }

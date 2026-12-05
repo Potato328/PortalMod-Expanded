@@ -149,6 +149,10 @@ public class ModBlocks {
 
     public static final RegistryObject<Block> SINGLE_AUTO_PORTAL = registerBlock("single_auto_portal", () -> new SingleAutoPortalBlock(AbstractBlock.Properties.copy(Blocks.STONE).noOcclusion()), "expanded");
 
+    //blocks for plaster
+    public static final RegistryObject<Block> GLUE_BLOCK = registerBlockNoItem("glue_tiles", () -> new Block(AbstractBlock.Properties.copy(Blocks.TERRACOTTA)));
+    public static final RegistryObject<Block> DIRTY_GLUE_BLOCK = registerBlockNoItem("dirty_glue_tiles", () -> new Block(AbstractBlock.Properties.copy(Blocks.TERRACOTTA)));
+
     //Registers blocks
     private static <T extends Block>RegistryObject<T> registerBlock(String name, Supplier<T> block, String tab) {
         RegistryObject<T> registeredBlock = BLOCKS.register(name, block);

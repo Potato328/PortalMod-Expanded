@@ -18,7 +18,8 @@ expanding the selection to include both portal games and all styles of Portal 2.
 
   CONTRIBUTORS
   maybejahmess - Arbored Chamber Doors
-  Tec - The Original Fizzler Texture Shader and Allowing Its Use'''
+  Tec - The Original Fizzler Texture Shader and Allowing Its Use
+  LexLim - Sound Design'''
 
 [[dependencies.${mod_id}]]
 modId = "forge"

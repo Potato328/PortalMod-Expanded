@@ -1,13 +1,16 @@
 package com.potato328.portalmodexpanded.block.sorted.button;
 
+import com.potato328.portalmodexpanded.ModSounds;
 import net.minecraft.block.BlockState;
 import net.minecraft.util.Direction;
+import net.minecraft.util.SoundCategory;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.shapes.ISelectionContext;
 import net.minecraft.util.math.shapes.VoxelShape;
 import net.minecraft.util.math.shapes.VoxelShapes;
 import net.minecraft.util.math.vector.Vector3f;
 import net.minecraft.world.IBlockReader;
+import net.minecraft.world.World;
 import net.portalmod.common.sorted.button.ButtonMode;
 import net.portalmod.common.sorted.button.QuadBlockCorner;
 import net.portalmod.common.sorted.button.SuperButtonBlock;
@@ -16,6 +19,7 @@ import net.portalmod.core.math.Mat4;
 import net.portalmod.core.math.Vec3;
 import net.minecraft.util.Direction.Axis;
 import net.portalmod.core.math.VoxelShapeGroup;
+import net.portalmod.core.util.ModUtil;
 
 public class VintageSuperButton extends SuperButtonBlock {
 
@@ -76,5 +80,13 @@ public class VintageSuperButton extends SuperButtonBlock {
 
     private VoxelShapeGroup getShapeGroup(BlockState state) {
         return SHAPES.get(state.getValue(FACING), state.getValue(CORNER));
+    }
+
+    @Override
+    public void playActivationSound(World level, BlockPos pos, boolean activated) {}
+
+    @Override
+    public void playPressSound(World level, BlockPos pos, boolean pressed) {
+        level.playSound(null, pos, pressed ? ModSounds.VINTAGE_SUPER_BUTTON_PRESS.get() : ModSounds.VINTAGE_SUPER_BUTTON_DEPRESS.get(), SoundCategory.BLOCKS, 1, ModUtil.randomSlightSoundPitch());
     }
 }

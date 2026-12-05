@@ -1,21 +1,25 @@
 package com.potato328.portalmodexpanded.block.sorted.cubedropper;
 
+import com.potato328.portalmodexpanded.ModSounds;
 import com.potato328.portalmodexpanded.tileentity.ModTileEntities;
 import net.minecraft.block.BlockRenderType;
 import net.minecraft.block.BlockState;
 import net.minecraft.state.properties.DoubleBlockHalf;
 import net.minecraft.tileentity.TileEntity;
+import net.minecraft.util.SoundCategory;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.shapes.ISelectionContext;
 import net.minecraft.util.math.shapes.VoxelShape;
 import net.minecraft.util.math.vector.Vector3f;
 import net.minecraft.world.IBlockReader;
+import net.minecraft.world.World;
 import net.portalmod.common.sorted.button.QuadBlockCorner;
 import net.portalmod.common.sorted.cubedropper.CubeDropperBlock;
 import net.portalmod.core.math.BiHashMap;
 import net.portalmod.core.math.Mat4;
 import net.portalmod.core.math.Vec3;
 import net.portalmod.core.math.VoxelShapeGroup;
+import net.portalmod.core.util.ModUtil;
 
 import javax.annotation.Nullable;
 
@@ -68,6 +72,12 @@ public class VintageCubeDropperBlock extends CubeDropperBlock {
     @Override
     public BlockRenderType getRenderShape(BlockState state) {
         return BlockRenderType.MODEL;
+    }
+
+    @Override
+    public void setOpen(boolean open, BlockState blockState, World world, BlockPos pos) {
+        this.setBlockStateValue(OPEN, open, blockState, world, pos);
+        world.playSound(null, pos, open ? ModSounds.VINTAGE_DROPPER_OPEN.get() : ModSounds.VINTAGE_DROPPER_CLOSE.get(), SoundCategory.BLOCKS, 1, ModUtil.randomSlightSoundPitch());
     }
 
 

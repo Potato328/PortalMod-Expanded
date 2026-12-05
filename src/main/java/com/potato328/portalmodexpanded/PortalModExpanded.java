@@ -41,6 +41,7 @@ public class PortalModExpanded {
         //MinecraftForge.EVENT_BUS.register(new VintageBlackplateSecondarySyncHandler());
         //MinecraftForge.EVENT_BUS.register(new DecalTextureStitchHandler());
         ModTileEntities.TILE_ENTITY.register(eventBus);
+        ModSounds.SOUNDS.register(eventBus);
 
         //ApertureProps Specific
         if(ModList.get().isLoaded("apertureprops")) {

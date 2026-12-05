@@ -1,18 +1,25 @@
 package com.potato328.portalmodexpanded.block.sorted.button;
 
+import com.potato328.portalmodexpanded.ModSounds;
 import net.minecraft.block.BlockState;
 import net.minecraft.state.properties.DoubleBlockHalf;
 import net.minecraft.util.Direction;
+import net.minecraft.util.SoundCategory;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.shapes.ISelectionContext;
 import net.minecraft.util.math.shapes.VoxelShape;
 import net.minecraft.world.IBlockReader;
+import net.minecraft.world.World;
+import net.minecraft.world.server.ServerWorld;
 import net.portalmod.common.sorted.button.ButtonMode;
 import net.portalmod.common.sorted.button.StandingButtonBlock;
 import net.portalmod.core.math.BiHashMap;
 import net.portalmod.core.math.Mat4;
 import net.portalmod.core.math.Vec3;
 import net.portalmod.core.math.VoxelShapeGroup;
+import net.portalmod.core.util.ModUtil;
+
+import java.util.Random;
 
 public class VintageStandingButton extends StandingButtonBlock {
 
@@ -66,6 +73,42 @@ public class VintageStandingButton extends StandingButtonBlock {
     @Override
     public VoxelShape getShape(BlockState state, IBlockReader level, BlockPos pos, ISelectionContext context) {
         return SHAPE.get(state.getValue(FACING), state.getValue(HALF)).getVariant(state.getValue(PRESSED) ? "on" : "off");
+    }
+
+    @Override
+    public void tick(BlockState blockState, ServerWorld world, BlockPos pos, Random random) {
+        if (blockState.getValue(PRESSED)) {
+            this.setBlockStateValue(PRESSED, false, blockState, world, pos);
+            world.updateNeighborsAt(pos, this);
+            if (blockState.getValue(MODE) == ButtonMode.NORMAL) {
+                setActivated(false, blockState, world, pos);
+            }
+            this.updateAllNeighbors(world, pos, world.getBlockState(pos));
+        }
+    }
+
+    @Override
+    public void press(BlockState blockState, World world, BlockPos pos) {
+        ButtonMode mode = blockState.getValue(MODE);
+        Boolean wasActive = blockState.getValue(ACTIVE);
+
+        this.setBlockStateValue(PRESSED, true, blockState, world, pos);
+        world.getBlockTicks().scheduleTick(pos, this, BUTTON_DELAY);
+
+        if (mode == ButtonMode.NORMAL || mode == ButtonMode.PERSISTENT && !wasActive) {
+            this.setActivated(true, blockState, world, pos);
+        }
+        else if (mode == ButtonMode.TOGGLE) {
+            this.setActivated(!wasActive, blockState, world, pos);
+        }
+
+        this.updateAllNeighbors(world, pos, blockState);
+    }
+
+
+    private void setActivated(boolean activated, BlockState blockState, World world, BlockPos pos) {
+        this.setBlockStateValue(ACTIVE, activated, blockState, world, pos);
+        world.playSound(null, pos, activated ? ModSounds.VINTAGE_BUTTON_PRESS.get() : ModSounds.VINTAGE_BUTTON_DEPRESS.get(), SoundCategory.BLOCKS, 1, ModUtil.randomSlightSoundPitch());
     }
 
 }

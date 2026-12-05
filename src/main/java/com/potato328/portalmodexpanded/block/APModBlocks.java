@@ -1,6 +1,8 @@
 package com.potato328.portalmodexpanded.block;
 
 import com.potato328.portalmodexpanded.ModInventoryTab;
+import com.potato328.portalmodexpanded.block.sorted.advancedframe.RustyAdvancedFrame;
+import com.potato328.portalmodexpanded.block.sorted.advancedframe.VintageAdvancedFrame;
 import net.minecraft.block.*;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
@@ -25,9 +27,9 @@ public class APModBlocks {
 
     //Vintage Blocks
     public static final RegistryObject<Block> VINTAGE_ADVANCED_FRAME = registerBlock("vintage_advanced_frame",
-            () -> new SolidAdvancedFrameBlock(AbstractBlock.Properties.copy(Blocks.IRON_BLOCK).noOcclusion()), "vintage");
+            () -> new VintageAdvancedFrame(AbstractBlock.Properties.copy(Blocks.IRON_BLOCK).noOcclusion()), "vintage");
     public static final RegistryObject<Block> RUSTY_ADVANCED_FRAME = registerBlock("rusty_advanced_frame",
-            () -> new SolidAdvancedFrameBlock(AbstractBlock.Properties.copy(Blocks.IRON_BLOCK).noOcclusion()), "vintage");
+            () -> new RustyAdvancedFrame(AbstractBlock.Properties.copy(Blocks.IRON_BLOCK).noOcclusion()), "vintage");
 
     //Registers blocks
     private static <T extends Block>RegistryObject<T> registerBlock(String name, Supplier<T> block, String tab) {
