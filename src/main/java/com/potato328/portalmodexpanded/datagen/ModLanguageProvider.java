@@ -2,6 +2,7 @@ package com.potato328.portalmodexpanded.datagen;
 
 import com.potato328.portalmodexpanded.ModInventoryTab;
 import com.potato328.portalmodexpanded.PortalModExpanded;
+import com.potato328.portalmodexpanded.block.APModBlocks;
 import com.potato328.portalmodexpanded.block.ModBlocks;
 import com.potato328.portalmodexpanded.item.ModItems;
 import net.minecraft.data.DataGenerator;
@@ -91,6 +92,9 @@ public class ModLanguageProvider extends LanguageProvider {
         add(ModBlocks.VINTAGE_SUPER_BUTTON.get(), "Vintage Super Button");
         add(ModBlocks.VINTAGE_STANDING_BUTTON.get(), "Vintage Standing Button");
         add(ModItems.VINTAGE_ANTLINE.get(), "Vintage Antline");
+
+        add(APModBlocks.RUSTY_ADVANCED_FRAME.get(), "Rusty Vintage Frame");
+        add(APModBlocks.VINTAGE_ADVANCED_FRAME.get(), "Vintage Frame");
 
         //Expanded Blocks and Items
         add(ModBlocks.SINGLE_AUTO_PORTAL.get(), "Single Auto Portal");
