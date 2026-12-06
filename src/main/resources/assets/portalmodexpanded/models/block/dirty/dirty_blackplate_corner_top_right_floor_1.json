@@ -1,8 +1,0 @@
-{
-  "parent": "portalmod:block/cube_corner_floor",
-  "textures": {
-    "top": "portalmodexpanded:block/dirty/dirty_blackplate_top_right_1",
-    "bottom": "portalmodexpanded:block/dirty/dirty_blackplate_floor_top_left_1",
-    "side": "portalmodexpanded:block/dirty/dirty_blackplate_1"
-  }
-}

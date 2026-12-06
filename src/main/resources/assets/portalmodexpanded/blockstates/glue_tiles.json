@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "portalmodexpanded:block/glue_block"
+    }
+  }
+}
