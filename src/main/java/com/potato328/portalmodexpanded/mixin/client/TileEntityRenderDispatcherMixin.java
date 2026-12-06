@@ -1,7 +1,7 @@
 package com.potato328.portalmodexpanded.mixin.client;
 
-import com.potato328.portalmodexpanded.block.sorted.cubedropper.VintageCubeDropperTileEntity;
-import com.potato328.portalmodexpanded.client.renderer.VintageCubeDropperTER;
+import com.potato328.portalmodexpanded.common.sorted.cubedropper.VintageCubeDropperTileEntity;
+import com.potato328.portalmodexpanded.common.sorted.cubedropper.VintageCubeDropperTER;
 import net.minecraft.client.renderer.tileentity.TileEntityRenderer;
 import net.minecraft.client.renderer.tileentity.TileEntityRendererDispatcher;
 import net.minecraft.tileentity.TileEntity;

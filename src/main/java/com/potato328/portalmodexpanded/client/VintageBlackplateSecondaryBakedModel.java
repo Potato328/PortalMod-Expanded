@@ -1,7 +1,7 @@
 package com.potato328.portalmodexpanded.client;
 
-import com.potato328.portalmodexpanded.util.DecalQuadHelper;
-import com.potato328.portalmodexpanded.util.SecondaryPanelTextures;
+import com.potato328.portalmodexpanded.common.util.DecalQuadHelper;
+import com.potato328.portalmodexpanded.common.util.SecondaryPanelTextures;
 import net.minecraft.block.BlockState;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.model.BakedQuad;
@@ -17,12 +17,8 @@ import net.minecraftforge.client.model.data.IDynamicBakedModel;
 import net.minecraftforge.client.model.data.IModelData;
 import net.minecraftforge.client.model.data.ModelDataMap;
 import net.minecraftforge.client.model.data.ModelProperty;
-import org.apache.logging.log4j.LogManager;
 
-import javax.annotation.Nonnull;
-import javax.annotation.Nullable;
 import java.util.ArrayList;
-import java.util.Collections;
 import java.util.List;
 import java.util.Random;
 

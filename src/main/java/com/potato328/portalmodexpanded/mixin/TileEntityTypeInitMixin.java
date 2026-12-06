@@ -1,6 +1,6 @@
 package com.potato328.portalmodexpanded.mixin;
 
-import com.potato328.portalmodexpanded.block.ModBlocks;
+import com.potato328.portalmodexpanded.core.registry.ModBlocks;
 import net.minecraft.block.Block;
 import net.portalmod.core.init.TileEntityTypeInit;
 import org.spongepowered.asm.mixin.Mixin;

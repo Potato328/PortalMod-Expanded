@@ -1,6 +1,6 @@
 package com.potato328.portalmodexpanded.client;
 
-import com.potato328.portalmodexpanded.util.SecondaryPanelTextures;
+import com.potato328.portalmodexpanded.common.util.SecondaryPanelTextures;
 import net.minecraft.client.renderer.model.IBakedModel;
 import net.minecraft.client.renderer.model.ModelResourceLocation;
 import net.minecraft.util.ResourceLocation;

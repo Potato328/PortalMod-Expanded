@@ -1,8 +1,7 @@
 package com.potato328.portalmodexpanded.client;
 
-import com.potato328.portalmodexpanded.block.sorted.antline.VintageAntlineBakedModel;
-import com.potato328.portalmodexpanded.block.sorted.antline.VintageAntlineLoader;
-import com.potato328.portalmodexpanded.util.SecondaryPanelTextures;
+import com.potato328.portalmodexpanded.common.sorted.antline.VintageAntlineBakedModel;
+import com.potato328.portalmodexpanded.common.sorted.antline.VintageAntlineLoader;
 import net.minecraft.client.renderer.texture.AtlasTexture;
 import net.minecraft.util.ResourceLocation;
 import net.minecraftforge.api.distmarker.Dist;

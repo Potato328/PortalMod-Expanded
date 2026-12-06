@@ -409,7 +409,7 @@
 [22Oct2026 00:35:16.263] [modloading-worker-4/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v36.2.42 Initialized
 [22Oct2026 00:35:16.285] [modloading-worker-9/DEBUG] [mixin/]: Mixing TileEntityTypeInitMixin from portalmodexpanded.mixins.json into net.portalmod.core.init.TileEntityTypeInit
 [22Oct2026 00:35:16.452] [modloading-worker-2/DEBUG] [net.minecraftforge.fml.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for portalmodexpanded
-[22Oct2026 00:35:16.456] [modloading-worker-2/DEBUG] [net.minecraftforge.fml.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.potato328.portalmodexpanded.EventHandler to FORGE
+[22Oct2026 00:35:16.456] [modloading-worker-2/DEBUG] [net.minecraftforge.fml.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.potato328.portalmodexpanded.core.event.EventHandler to FORGE
 [22Oct2026 00:35:16.456] [modloading-worker-2/DEBUG] [net.minecraftforge.fml.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.potato328.portalmodexpanded.client.VintageBlackplateSecondaryClientCache to FORGE
 [22Oct2026 00:35:16.459] [modloading-worker-2/DEBUG] [mixin/]: Mixing level.ClientLevelMixin from portalmod.mixins.json into net.minecraft.client.world.ClientWorld
 [22Oct2026 00:35:16.830] [modloading-worker-2/DEBUG] [net.minecraftforge.fml.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.potato328.portalmodexpanded.client.VintageBlackplateSecondaryModelBakeHandler to MOD
@@ -417,8 +417,8 @@
 [22Oct2026 00:35:16.838] [modloading-worker-4/DEBUG] [net.minecraftforge.fml.config.ConfigTracker/CONFIG]: Config file forge-server.toml for forge tracking
 [22Oct2026 00:35:16.838] [modloading-worker-4/DEBUG] [net.minecraftforge.fml.config.ConfigTracker/CONFIG]: Config file forge-common.toml for forge tracking
 [22Oct2026 00:35:16.839] [modloading-worker-2/DEBUG] [net.minecraftforge.fml.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.potato328.portalmodexpanded.client.ClientEventHandler to MOD
-[22Oct2026 00:35:16.860] [modloading-worker-2/DEBUG] [net.minecraftforge.fml.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.potato328.portalmodexpanded.VintageBlackplateSecondarySyncHandler to FORGE
-[22Oct2026 00:35:16.882] [modloading-worker-2/DEBUG] [net.minecraftforge.fml.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.potato328.portalmodexpanded.WrenchHandler to FORGE
+[22Oct2026 00:35:16.860] [modloading-worker-2/DEBUG] [net.minecraftforge.fml.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.potato328.portalmodexpanded.common.util.VintageBlackplateSecondarySyncHandler to FORGE
+[22Oct2026 00:35:16.882] [modloading-worker-2/DEBUG] [net.minecraftforge.fml.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.potato328.portalmodexpanded.common.util.WrenchHandler to FORGE
 [22Oct2026 00:35:16.887] [modloading-worker-2/DEBUG] [net.minecraftforge.fml.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.potato328.portalmodexpanded.datagen.DataGenerators to MOD
 [22Oct2026 00:35:16.964] [modloading-worker-9/DEBUG] [net.minecraftforge.fml.config.ConfigTracker/CONFIG]: Config file portalmod-client.toml for portalmod tracking
 [22Oct2026 00:35:16.964] [modloading-worker-9/DEBUG] [net.minecraftforge.fml.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for portalmod

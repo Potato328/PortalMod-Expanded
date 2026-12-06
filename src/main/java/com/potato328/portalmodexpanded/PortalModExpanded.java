@@ -1,14 +1,16 @@
 package com.potato328.portalmodexpanded;
 
-import com.potato328.portalmodexpanded.block.APModBlocks;
-import com.potato328.portalmodexpanded.block.ModBlocks;
+import com.potato328.portalmodexpanded.client.ColorHandler;
+import com.potato328.portalmodexpanded.core.event.EventHandler;
+import com.potato328.portalmodexpanded.core.registry.APModBlocks;
+import com.potato328.portalmodexpanded.core.registry.ModBlocks;
 import com.potato328.portalmodexpanded.client.ClientEventHandler;
-import com.potato328.portalmodexpanded.client.renderer.CameraP2TER;
-import com.potato328.portalmodexpanded.client.renderer.P1AutoPortalTER;
-import com.potato328.portalmodexpanded.client.renderer.SingleAutoPortalTER;
-import com.potato328.portalmodexpanded.item.ModItems;
-import com.potato328.portalmodexpanded.network.ModNetwork;
-import com.potato328.portalmodexpanded.tileentity.ModTileEntities;
+import com.potato328.portalmodexpanded.common.sorted.autoportal.P1AutoPortalTER;
+import com.potato328.portalmodexpanded.common.sorted.autoportal.SingleAutoPortalTER;
+import com.potato328.portalmodexpanded.core.registry.ModItems;
+import com.potato328.portalmodexpanded.core.registry.ModSounds;
+import com.potato328.portalmodexpanded.common.network.ModNetwork;
+import com.potato328.portalmodexpanded.core.registry.ModTileEntities;
 import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.renderer.RenderTypeLookup;
 import net.minecraftforge.common.MinecraftForge;
@@ -117,8 +119,6 @@ public class PortalModExpanded {
                 RenderTypeLookup.setRenderLayer(APModBlocks.RUSTY_ADVANCED_FRAME.get(), RenderType.cutout());
                 RenderTypeLookup.setRenderLayer(APModBlocks.VINTAGE_ADVANCED_FRAME.get(), RenderType.cutout());
             }
-
-            ClientRegistry.bindTileEntityRenderer(ModTileEntities.CAMERA_P2.get(), CameraP2TER::new);
             ClientRegistry.bindTileEntityRenderer(ModTileEntities.SINGLE_AUTOPORTAL.get(), SingleAutoPortalTER::new);
             ClientRegistry.bindTileEntityRenderer(ModTileEntities.P1_AUTOPORTAL.get(), P1AutoPortalTER::new);
 
