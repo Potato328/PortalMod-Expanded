@@ -1,7 +1,7 @@
 {
   "parent": "portalmod:block/cube_part_top",
   "textures": {
-    "side": "portalmodexpanded:block/dirty/dirty_lunecast_panel_top",
-    "top": "portalmodexpanded:block/dirty/dirty_lunecast_tiles"
+    "side": "portalmodexpanded:block/dirty_lunecast_panel_top",
+    "top": "portalmodexpanded:block/dirty_lunecast_tiles"
   }
 }

@@ -1,8 +1,8 @@
 {
   "parent": "block/slab",
   "textures": {
-    "side": "portalmodexpanded:block/vintage/dark/vintage_blackplate_tiles",
-    "bottom": "portalmodexpanded:block/vintage/dark/vintage_blackplate_slab_bottom",
-    "top": "portalmodexpanded:block/vintage/dark/vintage_blackplate_slab_top"
+    "side": "portalmodexpanded:block/vintage_blackplate_tiles_dark",
+    "bottom": "portalmodexpanded:block/vintage_blackplate_slab_bottom_dark",
+    "top": "portalmodexpanded:block/vintage_blackplate_slab_top_dark"
   }
 }

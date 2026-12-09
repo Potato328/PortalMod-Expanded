@@ -1,8 +1,0 @@
-{
-  "parent": "block/slab",
-  "textures": {
-    "side": "portalmodexpanded:block/1/ab_tiles_c",
-    "bottom": "portalmodexpanded:block/1/ab_c",
-    "top": "portalmodexpanded:block/1/ab_c"
-  }
-}

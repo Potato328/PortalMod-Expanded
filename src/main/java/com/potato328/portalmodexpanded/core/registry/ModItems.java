@@ -5,6 +5,7 @@ import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.RegistryObject;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
+import net.portalmod.common.items.PanelBlockItem;
 import net.portalmod.common.sorted.antline.AntlineBlockItem;
 
 public class ModItems {
@@ -15,6 +16,8 @@ public class ModItems {
     public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, "portalmodexpanded");
 
     public static final RegistryObject<Item> VINTAGE_ANTLINE = ITEMS.register("vintage_antline", () -> new AntlineBlockItem(ModBlocks.VINTAGE_ANTLINE.get(), properties("vintage")));
+
+    public static final RegistryObject<Item> ARBORED_BLACKPLATE = ITEMS.register("arbored_blackplate", () -> new PanelBlockItem(ModBlocks.ARBORED_BLACKPLATE.get(), properties("arbored")));
 
     public static Item.Properties properties(String tab) {
         switch (tab) {

@@ -1,0 +1,9 @@
+{
+ "parent": "minecraft:block/cube_bottom_top",
+ "textures": {
+  "side": "portalmodexpanded:block/arbored_blackplate_single_14",
+  "top": "portalmodexpanded:block/arbored_blackplate_top_1",
+  "bottom": "portalmodexpanded:block/arbored_blackplate_bottom_1",
+  "particle": "portalmodexpanded:block/arbored_blackplate_single_1"
+ }
+}

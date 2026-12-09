@@ -2,7 +2,7 @@
   "parent": "portalmod:block/frame_block_beam",
   "textures": {
     "base": "portalmod:block/rusty_iron_frame",
-    "inner": "portalmodexpanded:block/dirty/old_panel",
+    "inner": "portalmodexpanded:block/old_panel",
     "beam": "portalmod:block/rusty_platform_beam"
   }
 }

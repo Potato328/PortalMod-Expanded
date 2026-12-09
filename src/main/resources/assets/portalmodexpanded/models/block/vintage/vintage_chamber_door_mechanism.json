@@ -3,8 +3,8 @@
 	"ambientocclusion": false,
 	"texture_size": [32, 32],
 	"textures": {
-		"0": "portalmodexpanded:block/vintage/vintage_chamber_door_mechanism",
-		"particle": "portalmodexpanded:block/vintage/vintage_chamber_door_mechanism"
+		"0": "portalmodexpanded:block/vintage_chamber_door_mechanism",
+		"particle": "portalmodexpanded:block/vintage_chamber_door_mechanism"
 	},
 	"elements": [
 		{

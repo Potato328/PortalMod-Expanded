@@ -1,9 +1,9 @@
 {
   "parent": "portalmod:block/cube_corner_bottom",
   "textures": {
-    "bottom": "portalmodexpanded:block/dirty/dirty_blackplate_tiles",
-    "back": "portalmodexpanded:block/dirty/dirty_blackplate_bottom",
-    "left": "portalmodexpanded:block/dirty/dirty_blackplate_bottom_left",
-    "right": "portalmodexpanded:block/dirty/dirty_blackplate_bottom_right"
+    "bottom": "portalmodexpanded:block/dirty_blackplate_tiles",
+    "back": "portalmodexpanded:block/dirty_blackplate_bottom",
+    "left": "portalmodexpanded:block/dirty_blackplate_bottom_left",
+    "right": "portalmodexpanded:block/dirty_blackplate_bottom_right"
   }
 }

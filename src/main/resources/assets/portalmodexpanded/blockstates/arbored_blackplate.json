@@ -1,0 +1,63 @@
+{
+  "multipart": [
+    {"apply": {"model": "portalmodexpanded:block/empty"}},
+
+    {"when": {"state": "single"}, "apply": [
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_single_1", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_single_2", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_single_3", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_single_4", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_single_5", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_single_6", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_single_7", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_single_8", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_single_9", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_single_10", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_single_11", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_single_12", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_single_13", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_single_14", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_single_15", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_single_16", "weight": 1}]},
+
+    {"when": {"state": "bottom"}, "apply": [
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_1x2_1", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_1x2_2", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_1x2_3", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_1x2_4", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_1x2_5", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_1x2_6", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_1x2_7", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_1x2_8", "weight": 1}]},
+
+    {"when": {"state": "bottom_left", "axis": "x"}, "apply": [
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_2x2_1", "y": 180, "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_2x2_2", "y": 180, "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_2x2_3", "y": 180, "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_2x2_4", "y": 180, "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_2x2_5", "y": 180, "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_2x2_6", "y": 180, "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_2x2_7", "y": 180, "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_2x2_8", "y": 180, "weight": 1}]},
+
+    {"when": {"state": "bottom_left", "axis": "z"}, "apply": [
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_2x2_1", "y": 90, "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_2x2_2", "y": 90,"weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_2x2_3", "y": 90,"weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_2x2_4", "y": 90,"weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_2x2_5", "y": 90,"weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_2x2_6", "y": 90,"weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_2x2_7", "y": 90,"weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_2x2_8", "y": 90,"weight": 1}]},
+
+    {"when": {"state": "floor_bottom_left", "axis": "x|z"}, "apply": [
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_2x2_floor_1", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_2x2_floor_2", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_2x2_floor_3", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_2x2_floor_4", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_2x2_floor_5", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_2x2_floor_6", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_2x2_floor_7", "weight": 1},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_2x2_floor_8", "weight": 1}]}
+  ]
+}

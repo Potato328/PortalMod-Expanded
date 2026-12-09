@@ -3,10 +3,10 @@
 	"credit": "Made with Blockbench",
 	"ambientocclusion": false,
 	"textures": {
-		"0": "portalmodexpanded:block/vintage/vintage_fizzler_emitter",
-		"1": "portalmodexpanded:block/vintage/vintage_fizzler_field_bottom_left",
-		"2": "portalmodexpanded:block/vintage/vintage_fizzler_field_bottom_right",
-		"particle": "portalmodexpanded:block/vintage/vintage_fizzler_emitter"
+		"0": "portalmodexpanded:block/vintage_fizzler_emitter",
+		"1": "portalmodexpanded:block/vintage_fizzler_field_bottom_left",
+		"2": "portalmodexpanded:block/vintage_fizzler_field_bottom_right",
+		"particle": "portalmodexpanded:block/vintage_fizzler_emitter"
 	},
 	"elements": [
 		{

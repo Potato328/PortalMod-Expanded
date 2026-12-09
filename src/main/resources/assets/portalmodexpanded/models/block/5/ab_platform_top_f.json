@@ -1,8 +1,0 @@
-{
-  "parent": "portalmod:block/template_platform_top_tint",
-  "textures": {
-    "top": "portalmodexpanded:block/5/ab_top_f",
-    "side": "portalmodexpanded:block/empty",
-    "bottom": "portalmodexpanded:block/empty"
-  }
-}

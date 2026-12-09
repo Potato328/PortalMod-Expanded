@@ -2,8 +2,8 @@
 	"format_version": "1.9.0",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"1": "portalmodexpanded:block/dirty/small_debris",
-		"particle": "portalmodexpanded:block/dirty/small_debris"
+		"1": "portalmodexpanded:block/small_debris",
+		"particle": "portalmodexpanded:block/small_debris"
 	},
 	"elements": [
 		{

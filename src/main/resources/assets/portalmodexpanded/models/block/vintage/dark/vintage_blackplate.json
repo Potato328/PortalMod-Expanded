@@ -1,8 +1,8 @@
 {
   "parent": "minecraft:block/cube_bottom_top",
   "textures": {
-    "side": "portalmodexpanded:block/vintage/dark/vintage_blackplate",
-    "top": "portalmodexpanded:block/vintage/dark/vintage_blackplate_top",
-    "bottom": "portalmodexpanded:block/vintage/dark/vintage_blackplate_bottom"
+    "side": "portalmodexpanded:block/vintage_blackplate_dark",
+    "top": "portalmodexpanded:block/vintage_blackplate_top",
+    "bottom": "portalmodexpanded:block/vintage_blackplate_bottom"
   }
 }

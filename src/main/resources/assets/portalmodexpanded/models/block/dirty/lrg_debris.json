@@ -3,8 +3,8 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [32, 32],
 	"textures": {
-		"1": "portalmodexpanded:block/dirty/lrg_debris",
-		"particle": "portalmodexpanded:block/dirty/lrg_debris"
+		"1": "portalmodexpanded:block/lrg_debris",
+		"particle": "portalmodexpanded:block/lrg_debris"
 	},
 	"elements": [
 		{

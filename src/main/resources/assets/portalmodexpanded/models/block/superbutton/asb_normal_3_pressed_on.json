@@ -1,9 +1,9 @@
 {
   "parent": "portalmodexpanded:block/arbored_super_button_pressed",
   "textures": {
-    "case":     "portalmodexpanded:block/superbutton/asb_corner_1_active",
-    "bottom":   "portalmodexpanded:block/superbutton/asb_bottom_1",
-    "button":   "portalmodexpanded:block/superbutton/asb_top_normal",
-    "internals": "portalmodexpanded:block/superbutton/asb_internals"
+    "case":     "portalmodexpanded:block/arbored_super_button_button_corner_1_active",
+    "bottom":   "portalmodexpanded:block/arbored_super_button_button_bottom_1",
+    "button":   "portalmodexpanded:block/arbored_super_button_button_top_normal",
+    "internals": "portalmodexpanded:block/arbored_super_button_button_internals"
   }
 }

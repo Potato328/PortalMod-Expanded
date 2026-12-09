@@ -1,0 +1,9 @@
+{
+ "parent": "portalmodexpanded:block/panel_block_1x2",
+ "textures": {
+  "side": "portalmodexpanded:block/arbored_blackplate_1x2_3",
+  "top": "portalmodexpanded:block/arbored_blackplate_top_1",
+  "bottom": "portalmodexpanded:block/arbored_blackplate_bottom_1",
+  "particle": "portalmodexpanded:block/arbored_blackplate_1x2_3"
+ }
+}

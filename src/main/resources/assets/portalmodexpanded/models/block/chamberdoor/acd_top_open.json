@@ -1,8 +1,8 @@
 {
   "parent": "portalmod:/block/chamber_door_top_open",
   "textures": {
-    "middle":   "portalmodexpanded:block/chamberdoor/acd_middle_top",
-    "side"  :   "portalmodexpanded:block/chamberdoor/acd_side_top",
-    "particle": "portalmodexpanded:block/chamberdoor/acd_side_top"
+    "middle":   "portalmodexpanded:block/arbored_chamber_door_middle_top",
+    "side"  :   "portalmodexpanded:block/arbored_chamber_door_side_top",
+    "particle": "portalmodexpanded:block/arbored_chamber_door_side_top"
   }
 }

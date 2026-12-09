@@ -1,7 +1,7 @@
 {
   "parent": "block/thin_block",
   "textures": {
-    "tile": "portalmodexpanded:block/dirty/tile1"
+    "tile": "portalmodexpanded:block/tile1"
   },
   "elements": [
     {

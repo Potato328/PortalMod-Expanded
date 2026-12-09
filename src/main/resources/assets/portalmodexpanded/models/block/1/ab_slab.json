@@ -1,8 +1,0 @@
-{
-  "parent": "block/slab",
-  "textures": {
-    "side": "portalmod:block/arbored_blackplate_tiles",
-    "bottom": "portalmod:block/arbored_blackplate",
-    "top": "portalmod:block/arbored_blackplate"
-  }
-}

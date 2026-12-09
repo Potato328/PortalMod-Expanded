@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "portalmodexpanded:block/dirty/rusty_block"
+    "all": "portalmodexpanded:block/rusty_block"
   }
 }

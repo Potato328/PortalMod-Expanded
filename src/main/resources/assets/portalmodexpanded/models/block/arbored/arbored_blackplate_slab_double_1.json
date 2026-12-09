@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "side": "portalmodexpanded:block/arbored_blackplate_tiles",
+    "bottom": "portalmodexpanded:block/arbored_blackplate_single_1",
+    "top": "portalmodexpanded:block/arbored_blackplate_single_1"
+  }
+}

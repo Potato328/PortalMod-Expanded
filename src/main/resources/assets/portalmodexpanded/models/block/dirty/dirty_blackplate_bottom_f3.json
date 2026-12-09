@@ -1,7 +1,7 @@
 {
   "parent": "portalmod:block/cube_part_bottom_tint",
   "textures": {
-    "side": "portalmodexpanded:block/dirty/dirty_blackplate_bottom_f3",
+    "side": "portalmodexpanded:block/dirty_blackplate_bottom_f3",
     "bottom": "portalmodexpanded:block/empty"
   }
 }

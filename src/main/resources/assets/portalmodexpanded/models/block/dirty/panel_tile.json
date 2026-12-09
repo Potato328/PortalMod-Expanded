@@ -2,6 +2,6 @@
   "parent": "portalmod:block/frame_block",
   "textures": {
     "base": "portalmod:block/rusty_iron_frame",
-    "inner": "portalmodexpanded:block/dirty/old_panel"
+    "inner": "portalmodexpanded:block/old_panel"
   }
 }

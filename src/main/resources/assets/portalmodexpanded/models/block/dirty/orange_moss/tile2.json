@@ -1,6 +1,6 @@
 {
-	"parent": "portalmodexpanded:block/dirty/tile2_half",
+	"parent": "portalmodexpanded:block/tile2_half",
 	"textures": {
-		"tile": "portalmodexpanded:block/dirty/tile5"
+		"tile": "portalmodexpanded:block/tile5"
 	}
 }

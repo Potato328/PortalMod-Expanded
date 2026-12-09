@@ -1,8 +1,0 @@
-{
-  "parent": "portalmod:block/slab_top_tint",
-  "textures": {
-    "side": "portalmodexpanded:block/empty",
-    "bottom": "portalmodexpanded:block/empty",
-    "top": "portalmodexpanded:block/3/ab_top_f"
-  }
-}

@@ -1,8 +1,0 @@
-{
-  "parent": "block/cube_bottom_top",
-  "textures": {
-    "side": "portalmodexpanded:block/7/ab_tiles_c",
-    "top": "portalmodexpanded:block/7/ab_top_c",
-    "bottom": "portalmodexpanded:block/7/ab_tiles_c"
-  }
-}

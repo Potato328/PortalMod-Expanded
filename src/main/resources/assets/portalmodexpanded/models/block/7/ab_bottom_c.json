@@ -1,7 +1,0 @@
-{
-  "parent": "portalmod:block/cube_part_bottom",
-  "textures": {
-    "side": "portalmodexpanded:block/7/ab_panel_bottom_c",
-    "bottom": "portalmodexpanded:block/7/ab_tiles_c"
-  }
-}

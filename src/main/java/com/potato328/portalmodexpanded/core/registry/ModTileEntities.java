@@ -23,8 +23,6 @@ public class ModTileEntities {
 
     public static final RegistryObject<TileEntityType<ErodedFizzlerTileEntity>> ERODED_FIZZLER = TILE_ENTITY.register("eroded_fizzler", () -> TileEntityType.Builder.of(ErodedFizzlerTileEntity::new, TileEntityTypeInit.getBlocks(ModTileEntities::getErodedFizzlerBlocks)).build(null));
 
-    public static final RegistryObject<TileEntityType<CameraP2TileEntity>> CAMERA_P2 = TILE_ENTITY.register("camera_p2", () -> TileEntityType.Builder.of(CameraP2TileEntity::new, TileEntityTypeInit.getBlocks(ModTileEntities::getCameraP2Blocks)).build(null));
-
     public static final RegistryObject<TileEntityType<SingleAutoPortalTileEntity>> SINGLE_AUTOPORTAL = TILE_ENTITY.register("single_autoportal", () -> TileEntityType.Builder.of(SingleAutoPortalTileEntity::new, TileEntityTypeInit.getBlocks(ModTileEntities::getSingleAutoPortalBlocks)).build(null));
 
     public static final RegistryObject<TileEntityType<P1AutoPortalTileEntity>> P1_AUTOPORTAL = TILE_ENTITY.register("p1_autoportal", () -> TileEntityType.Builder.of(P1AutoPortalTileEntity::new, TileEntityTypeInit.getBlocks(ModTileEntities::getAutoPortalBlocks)).build(null));

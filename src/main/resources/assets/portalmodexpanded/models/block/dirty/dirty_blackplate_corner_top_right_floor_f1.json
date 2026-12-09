@@ -1,8 +1,8 @@
 {
   "parent": "portalmod:block/cube_corner_floor_tint",
   "textures": {
-    "top": "portalmodexpanded:block/dirty/dirty_blackplate_top_right_f1",
-    "bottom": "portalmodexpanded:block/dirty/dirty_blackplate_floor_top_left_f1",
-    "side": "portalmodexpanded:block/dirty/dirty_blackplate_f1"
+    "top": "portalmodexpanded:block/dirty_blackplate_top_right_f1",
+    "bottom": "portalmodexpanded:block/dirty_blackplate_floor_top_left_f1",
+    "side": "portalmodexpanded:block/dirty_blackplate_f1"
   }
 }

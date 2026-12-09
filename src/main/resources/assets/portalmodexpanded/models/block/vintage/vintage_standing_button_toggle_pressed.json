@@ -3,8 +3,8 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [32, 32],
 	"textures": {
-		"0": "portalmodexpanded:block/vintage/vintage_standing_button_yella",
-		"particle": "portalmodexpanded:block/vintage/vintage_standing_button_yella"
+		"0": "portalmodexpanded:block/vintage_standing_button_yella",
+		"particle": "portalmodexpanded:block/vintage_standing_button_yella"
 	},
 	"elements": [
 		{

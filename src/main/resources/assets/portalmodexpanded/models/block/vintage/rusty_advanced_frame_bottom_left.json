@@ -3,10 +3,10 @@
 	"credit": "Made By LexLim",
 	"ambientocclusion": false,
 	"textures": {
-		"0": "portalmodexpanded:block/vintage/rusty_advanced_frame_bottom_right",
-		"1": "portalmodexpanded:block/vintage/rusty_advanced_frame_side",
-		"2": "portalmodexpanded:block/vintage/rusty_meshed_advanced_frame",
-		"particle": "portalmodexpanded:block/vintage/rusty_advanced_frame_bottom_right"
+		"0": "portalmodexpanded:block/rusty_advanced_frame_bottom_right",
+		"1": "portalmodexpanded:block/rusty_advanced_frame_side",
+		"2": "portalmodexpanded:block/rusty_meshed_advanced_frame",
+		"particle": "portalmodexpanded:block/rusty_advanced_frame_bottom_right"
 	},
 	"elements": [
 		{

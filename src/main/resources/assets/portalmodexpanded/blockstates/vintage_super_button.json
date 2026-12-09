@@ -1,5 +1,7 @@
 {
   "multipart": [
+    {"apply": {"model": "portalmodexpanded:block/empty"}},
+
     {"when": {"mode": "normal", "pressed": "false", "corner": "up_left", "active": "false"}, "apply": {"model": "portalmodexpanded:block/vintage/vintage_super_button"}},
     {"when": {"mode": "normal", "pressed": "false", "corner": "up_left", "active": "true"}, "apply": {"model": "portalmodexpanded:block/vintage/vintage_super_button"}},
     {"when": {"mode": "normal", "pressed": "true", "corner": "up_left", "active": "false"}, "apply": {"model": "portalmodexpanded:block/vintage/vintage_super_button_pressed"}},

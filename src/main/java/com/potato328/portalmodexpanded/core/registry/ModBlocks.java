@@ -66,6 +66,8 @@ public class ModBlocks {
     public static final RegistryObject<Block> ARBORED_BLACKPLATE_9 = registerBlock("arbored_blackplate_9", () -> new PanelBlock(AbstractBlock.Properties.copy(Blocks.BLACK_CONCRETE)),"arbored");
     public static final RegistryObject<Block> ARBORED_BLACKPLATE_SLAB_9 = registerBlock("arbored_blackplate_slab_9", () -> new SlabBlock(AbstractBlock.Properties.copy(Blocks.BLACK_CONCRETE)),"arbored");
 
+    public static final RegistryObject<Block> ARBORED_BLACKPLATE = registerBlockNoItem("arbored_blackplate", () -> new PanelBlock(AbstractBlock.Properties.copy(Blocks.BLACK_CONCRETE).noOcclusion()));
+
 
     //Portal Mod Deco Blocks
     public static final RegistryObject<Block> DIRTY_BLACKPLATE = registerBlock("dirty_blackplate", () -> new PanelBlock(AbstractBlock.Properties.copy(Blocks.BLACK_CONCRETE)), "arbored");
@@ -145,7 +147,7 @@ public class ModBlocks {
     public static final RegistryObject<Block> VINTAGE_BLACKPLATE_PLYWOOD_DARK = registerBlock("vintage_blackplate_plywood_dark", () -> new PanelBlock(AbstractBlock.Properties.copy(Blocks.BLACK_CONCRETE)), "vintage");
 
     //Chamber Lights
-    public static final RegistryObject<Block> SINGLE_CHAMBER_LIGHT_BLACKPLATE = registerBlock("single_chamber_light_blackplate", () -> new SingleChamberLightBlock(AbstractBlock.Properties.copy(Blocks.REDSTONE_LAMP).lightLevel(i -> i.getValue(SingleChamberLightBlock.ACTIVE) ? 15 : 0)), "expanded");
+    public static final RegistryObject<Block> SINGLE_CHAMBER_LIGHT_BLACKPLATE = registerBlockNoItem("single_chamber_light_blackplate", () -> new SingleChamberLightBlock(AbstractBlock.Properties.copy(Blocks.REDSTONE_LAMP).lightLevel(i -> i.getValue(SingleChamberLightBlock.ACTIVE) ? 15 : 0)));
 
     public static final RegistryObject<Block> SINGLE_AUTO_PORTAL = registerBlock("single_auto_portal", () -> new SingleAutoPortalBlock(AbstractBlock.Properties.copy(Blocks.STONE).noOcclusion()), "expanded");
 

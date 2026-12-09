@@ -1,8 +1,8 @@
 {
   "parent": "portalmod:block/standing_button_top_template_pressed",
   "textures": {
-    "cover": "portalmodexpanded:block/standingbutton/astb_cover_toggle",
+    "cover": "portalmodexpanded:block/arbored_standing_button_cover_toggle",
     "light": "portalmod:block/standing_button_off",
-    "base": "portalmodexpanded:block/standingbutton/astb_base"
+    "base": "portalmodexpanded:block/arbored_standing_button_base"
   }
 }

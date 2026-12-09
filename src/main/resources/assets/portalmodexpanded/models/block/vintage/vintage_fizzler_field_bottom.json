@@ -1,7 +1,7 @@
 {
   "parent": "portalmod:block/pane_no_ao",
   "textures": {
-    "left":  "portalmodexpanded:block/vintage/vintage_fizzler_field_bottom",
-    "right": "portalmodexpanded:block/vintage/vintage_fizzler_field_bottom"
+    "left":  "portalmodexpanded:block/vintage_fizzler_field_bottom",
+    "right": "portalmodexpanded:block/vintage_fizzler_field_bottom"
   }
 }

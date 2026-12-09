@@ -1,7 +1,7 @@
 {
   "parent": "block/thin_block",
   "textures": {
-    "1": "portalmodexpanded:block/dirty/small_debris"
+    "1": "portalmodexpanded:block/small_debris"
   },
   "elements": [
     {

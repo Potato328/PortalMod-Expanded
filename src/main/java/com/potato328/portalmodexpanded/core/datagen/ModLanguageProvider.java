@@ -97,7 +97,7 @@ public class ModLanguageProvider extends LanguageProvider {
 
         //Expanded Blocks and Items
         add(ModBlocks.SINGLE_AUTO_PORTAL.get(), "Single Auto Portal");
-        add(ModBlocks.SINGLE_CHAMBER_LIGHT_BLACKPLATE.get(), "Single Chamber Light");
+        add(ModBlocks.SINGLE_CHAMBER_LIGHT_BLACKPLATE.get(), "Single Chamber Light [LEGACY]");
         add(ModBlocks.FRAME_TILES.get(), "Single Tile Frame");
         add(ModBlocks.FRAME_TILES_1.get(), "Double Tile Frame");
         add(ModBlocks.FRAME_TILES_2.get(), "Triple Tile Frame");

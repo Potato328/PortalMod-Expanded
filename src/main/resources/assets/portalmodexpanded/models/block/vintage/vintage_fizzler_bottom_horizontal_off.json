@@ -4,8 +4,8 @@
 	"ambientocclusion": false,
 	"texture_size": [64, 64],
 	"textures": {
-		"0": "portalmodexpanded:block/vintage/vintage_fizzler_emitter",
-		"particle": "portalmodexpanded:block/vintage/vintage_fizzler_emitter"
+		"0": "portalmodexpanded:block/vintage_fizzler_emitter",
+		"particle": "portalmodexpanded:block/vintage_fizzler_emitter"
 	},
 	"elements": [
 		{
