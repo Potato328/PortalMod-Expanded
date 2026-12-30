@@ -1,0 +1,24 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"texture_size": [77, 51],
+	"textures": {
+		"0": "moss",
+		"particle": "moss"
+	},
+	"elements": [
+		{
+			"from": [15, 0, 0],
+			"to": [16, 16, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [15, 0, 0]},
+			"faces": {
+				"north": {"uv": [0.41558, 10.98039, 0, 16], "texture": "#0"},
+				"east": {"uv": [0, 5.33333, 1.45455, 10.35294], "texture": "#0"},
+				"south": {"uv": [0, 10.98039, 0.83117, 16], "texture": "#0"},
+				"west": {"uv": [6.44156, 5.96078, 9.76623, 10.98039], "texture": "#0"},
+				"up": {"uv": [0, 10.98039, 1.24675, 16], "texture": "#0"},
+				"down": {"uv": [0, 10.98039, 1.03896, 16], "texture": "#0"}
+			}
+		}
+	]
+}

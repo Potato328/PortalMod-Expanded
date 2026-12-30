@@ -28,19 +28,19 @@ public class ModInventoryTab {
         private void setup() {
             TabSection arboredSection = addSection(
                     "itemGroup.portalmodexpanded.section.arbored",
-                    new ResourceLocation("portalmodexpanded", "textures/gui/banner/placeholder_banner.png"),
+                    new ResourceLocation("portalmodexpanded", "textures/gui/banner/banner_overgrown.png"),
                     1,
                     4.0F);
 
             TabSection vintageSection = addSection(
                     "itemGroup.portalmodexpanded.section.vintage",
-                    new ResourceLocation("portalmodexpanded", "textures/gui/banner/placeholder_banner.png"),
+                    new ResourceLocation("portalmodexpanded", "textures/gui/banner/banner_vintage.png"),
                     1,
                     4.0F);
 
             TabSection erodedSection = addSection(
                     "itemGroup.portalmodexpanded.section.eroded",
-                    new ResourceLocation("portalmodexpanded", "textures/gui/banner/placeholder_banner.png"),
+                    new ResourceLocation("portalmodexpanded", "textures/gui/banner/banner_eroded.png"),
                     1,
                     4.0F);
 
