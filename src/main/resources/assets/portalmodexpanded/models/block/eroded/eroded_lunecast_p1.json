@@ -1,8 +1,8 @@
 {
   "parent": "minecraft:block/cube_bottom_top",
   "textures": {
-    "side": "portalmodexpanded:block/eroded/p1_lunecast",
-    "top": "portalmodexpanded:block/eroded/p1_lunecast_top",
-    "bottom": "portalmodexpanded:block/eroded/p1_lunecast_top"
+    "side": "portalmodexpanded:block/p1_lunecast",
+    "top": "portalmodexpanded:block/p1_lunecast_top",
+    "bottom": "portalmodexpanded:block/p1_lunecast_top"
   }
 }

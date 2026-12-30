@@ -4,6 +4,7 @@ import com.potato328.portalmodexpanded.PortalModExpanded;
 import com.potato328.portalmodexpanded.core.registry.APModBlocks;
 import com.potato328.portalmodexpanded.core.registry.ModBlocks;
 import com.potato328.portalmodexpanded.core.registry.ModItems;
+import com.potato328.portalmodexpanded.core.registry.NoAPModBlocks;
 import net.minecraft.data.DataGenerator;
 import net.minecraftforge.common.data.LanguageProvider;
 
@@ -17,35 +18,11 @@ public class ModLanguageProvider extends LanguageProvider {
     protected void addTranslations() {
 
         //Arbored Blocks and Items
-        add(ModBlocks.ARBORED_BLACKPLATE_1.get(), "Arbored Blackplate Alt 1");
-        add(ModBlocks.ARBORED_BLACKPLATE_2.get(), "Arbored Blackplate Alt 2");
-        add(ModBlocks.ARBORED_BLACKPLATE_3.get(), "Arbored Blackplate Alt 3");
-        add(ModBlocks.ARBORED_BLACKPLATE_4.get(), "Arbored Blackplate Alt 4");
-        add(ModBlocks.ARBORED_BLACKPLATE_5.get(), "Arbored Blackplate Alt 5");
-        add(ModBlocks.ARBORED_BLACKPLATE_6.get(), "Arbored Blackplate Alt 6");
-        add(ModBlocks.ARBORED_BLACKPLATE_7.get(), "Arbored Blackplate Alt 7");
-        add(ModBlocks.ARBORED_BLACKPLATE_8.get(), "Arbored Blackplate Alt 8");
-        add(ModBlocks.ARBORED_BLACKPLATE_9.get(), "Arbored Blackplate Alt 9");
-
-        add(ModBlocks.ARBORED_BLACKPLATE_SLAB_1.get(), "Arbored Blackplate Slab Alt 1");
-        add(ModBlocks.ARBORED_BLACKPLATE_SLAB_2.get(), "Arbored Blackplate Slab Alt 2");
-        add(ModBlocks.ARBORED_BLACKPLATE_SLAB_3.get(), "Arbored Blackplate Slab Alt 3");
-        add(ModBlocks.ARBORED_BLACKPLATE_SLAB_4.get(), "Arbored Blackplate Slab Alt 4");
-        add(ModBlocks.ARBORED_BLACKPLATE_SLAB_5.get(), "Arbored Blackplate Slab Alt 5");
-        add(ModBlocks.ARBORED_BLACKPLATE_SLAB_6.get(), "Arbored Blackplate Slab Alt 6");
-        add(ModBlocks.ARBORED_BLACKPLATE_SLAB_7.get(), "Arbored Blackplate Slab Alt 7");
-        add(ModBlocks.ARBORED_BLACKPLATE_SLAB_8.get(), "Arbored Blackplate Slab Alt 8");
-        add(ModBlocks.ARBORED_BLACKPLATE_SLAB_9.get(), "Arbored Blackplate Slab Alt 9");
-
-        add(ModBlocks.ARBORED_BLACKPLATE_PLATFORM_1.get(), "Arbored Blackplate Platform Alt 1");
-        add(ModBlocks.ARBORED_BLACKPLATE_PLATFORM_2.get(), "Arbored Blackplate Platform Alt 2");
-        add(ModBlocks.ARBORED_BLACKPLATE_PLATFORM_3.get(), "Arbored Blackplate Platform Alt 3");
-        add(ModBlocks.ARBORED_BLACKPLATE_PLATFORM_4.get(), "Arbored Blackplate Platform Alt 4");
-        add(ModBlocks.ARBORED_BLACKPLATE_PLATFORM_5.get(), "Arbored Blackplate Platform Alt 5");
-        add(ModBlocks.ARBORED_BLACKPLATE_PLATFORM_6.get(), "Arbored Blackplate Platform Alt 6");
-        add(ModBlocks.ARBORED_BLACKPLATE_PLATFORM_7.get(), "Arbored Blackplate Platform Alt 7");
-        add(ModBlocks.ARBORED_BLACKPLATE_PLATFORM_8.get(), "Arbored Blackplate Platform Alt 8");
-        add(ModBlocks.ARBORED_BLACKPLATE_PLATFORM_9.get(), "Arbored Blackplate Platform Alt 9");
+        add(NoAPModBlocks.ARBORED_BLACKPLATE.get(), "Arbored Blackplate");
+        add(APModBlocks.ARBORED_BLACKPLATE_MULTI.get(), "Arbored Blackplate");
+        add(ModBlocks.ARBORED_BLACKPLATE_SLAB.get(), "Arbored Blackplate Slab");
+        add(ModBlocks.ARBORED_BLACKPLATE_PLATFORM.get(), "Arbored Blackplate Platform");
+        add(ModBlocks.ARBORED_BLACKPLATE_TILES.get(), "Arbored Blackplate Tiles");
 
         add(ModBlocks.DIRTY_BLACKPLATE.get(), "Dirty Blackplate");
         add(ModBlocks.DIRTY_BLACKPLATE_1.get(), "Ivy Blackplate");
@@ -59,6 +36,7 @@ public class ModLanguageProvider extends LanguageProvider {
 
         add(ModBlocks.DEBRIS.get(), "Debris");
         add(ModBlocks.TILE_DEBRIS.get(), "Loose Tiles");
+        add(ModBlocks.WALL_DEBRIS.get(), "Wall Debris");
 
         add(ModBlocks.ARBORED_SUPER_BUTTON.get(), "Arbored Super Button");
         add(ModBlocks.ARBORED_SUPER_BUTTON2.get(), "Arbored Super Button (No Case)");
@@ -105,10 +83,10 @@ public class ModLanguageProvider extends LanguageProvider {
         add(ModBlocks.FRAME_TILES_4.get(), "Full Tile Frame");
 
         //Inventory Tabs
-        add("itemGroup.expanded_arbor", "Expanded Arbor");
-        add("itemGroup.expanded_eroded", "Expanded Erosion");
-        add("itemGroup.expanded_vintage", "Expanded Vintage");
-        add("itemGroup.expanded", "PortalMod: Expanded");
+        add("itemGroup.portalmodexpanded", "Portal Mod: Expanded");
+        add("itemGroup.portalmodexpanded.section.arbored", "Overgrown");
+        add("itemGroup.portalmodexpanded.section.vintage", "Vintage");
+        add("itemGroup.portalmodexpanded.section.eroded", "Eroded");
 
         //Tooltips
         add("tooltip.portalmodexpanded.debris", "- §6Wrench§7: Swap between small and large");

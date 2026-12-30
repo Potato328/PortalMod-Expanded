@@ -1,7 +1,6 @@
 package com.potato328.portalmodexpanded.common.sorted.frametiles;
 
 import com.mojang.blaze3d.matrix.MatrixStack;
-import com.potato328.portalmodexpanded.common.block.TileFrameBlock_;
 import net.minecraft.client.renderer.IRenderTypeBuffer;
 import net.minecraft.client.renderer.model.RenderMaterial;
 import net.minecraft.client.renderer.texture.AtlasTexture;

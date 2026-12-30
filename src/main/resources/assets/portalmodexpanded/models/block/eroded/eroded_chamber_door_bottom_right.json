@@ -1,10 +1,10 @@
 {
   "parent": "portalmod:/block/chamber_door_bottom_sign",
   "textures": {
-    "middle":   "portalmodexpanded:block/eroded/p1_chamber_door_middle_bottom",
-    "side":     "portalmodexpanded:block/eroded/p1_chamber_door_bottom_left",
-    "sign":     "portalmodexpanded:block/eroded/p1_chamber_door_bottom_right",
+    "middle":   "portalmodexpanded:block/p1_chamber_door_middle_bottom",
+    "side":     "portalmodexpanded:block/p1_chamber_door_bottom_left",
+    "sign":     "portalmodexpanded:block/p1_chamber_door_bottom_right",
     "bottom":   "portalmod:block/chamber_door_bottom",
-    "particle": "portalmodexpanded:block/eroded/p1_chamber_door_bottom_right"
+    "particle": "portalmodexpanded:block/p1_chamber_door_bottom_right"
   }
 }

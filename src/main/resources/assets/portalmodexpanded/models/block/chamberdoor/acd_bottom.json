@@ -1,9 +1,0 @@
-{
-  "parent": "portalmod:/block/chamber_door_bottom",
-  "textures": {
-    "middle":   "portalmodexpanded:block/arbored_chamber_door_middle_bottom2",
-    "side":     "portalmodexpanded:block/arbored_chamber_door_side_bottom",
-    "bottom":   "portalmod:block/chamber_door_bottom",
-    "particle": "portalmodexpanded:block/arbored_chamber_door_side_bottom"
-  }
-}

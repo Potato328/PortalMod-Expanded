@@ -1,7 +1,7 @@
 {
   "parent": "portalmod:block/cube_corner_top",
   "textures": {
-    "top": "portalmodexpanded:block/vintage_blackplate_top_light",
+    "top": "portalmodexpanded:block/vintage_blackplate_top",
     "back": "portalmodexpanded:block/vintage_blackplate_panel_top_light",
     "left": "portalmodexpanded:block/vintage_blackplate_panel_top_left_light",
     "right": "portalmodexpanded:block/vintage_blackplate_panel_top_right_light"

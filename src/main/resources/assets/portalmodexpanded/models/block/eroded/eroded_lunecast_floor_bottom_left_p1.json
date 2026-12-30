@@ -1,8 +1,8 @@
 {
   "parent": "portalmod:block/cube_corner_floor",
   "textures": {
-    "top": "portalmodexpanded:block/eroded/p1_lunecast_floor_z_bottom_left",
-    "bottom": "portalmodexpanded:block/eroded/p1_lunecast_ceiling_z_top_left",
-    "side": "portalmodexpanded:block/eroded/p1_lunecast"
+    "top": "portalmodexpanded:block/p1_lunecast_floor_z_bottom_left",
+    "bottom": "portalmodexpanded:block/p1_lunecast_ceiling_z_top_left",
+    "side": "portalmodexpanded:block/p1_lunecast"
   }
 }

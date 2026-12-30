@@ -1,0 +1,5 @@
+{
+  "multipart": [
+    {"apply": {"model": "portalmodexpanded:block/arbored/arbored_blackplate_tiles"}}
+  ]
+}

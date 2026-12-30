@@ -29,8 +29,6 @@ minecraft {
         configureEach {
             workingDirectory project.file('run')
 
-            property 'log4j.configurationFile', project.file('src/main/resources/log4j2.xml').getAbsolutePath()
-
             property 'forge.logging.markers', 'REGISTRIES'
 
             property 'forge.logging.console.level', 'debug'

@@ -1,7 +1,7 @@
 {
   "parent": "portalmod:block/pane_no_ao_flat",
   "textures": {
-    "left":  "portalmodexpanded:block/eroded/p1_fizzler_field_top",
-    "right": "portalmodexpanded:block/eroded/p1_fizzler_field_top"
+    "left":  "portalmodexpanded:block/p1_fizzler_field_top",
+    "right": "portalmodexpanded:block/p1_fizzler_field_top"
   }
 }

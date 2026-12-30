@@ -1,12 +1,12 @@
 {
 	"format_version": "1.9.0",
 	"textures": {
-		"0": "portalmodexpanded:block/eroded/p1_fizzler_case_top",
-		"1": "portalmodexpanded:block/eroded/p1_fizzler_lights",
-		"2": "portalmodexpanded:block/eroded/p1_fizzler_back",
-		"3": "portalmodexpanded:block/eroded/p1_fizzler_field_top_left",
-		"4": "portalmodexpanded:block/eroded/p1_fizzler_field_top_right",
-		"particle": "portalmodexpanded:block/eroded/p1_fizzler_case_top"
+		"0": "portalmodexpanded:block/p1_fizzler_case_top",
+		"1": "portalmodexpanded:block/p1_fizzler_lights",
+		"2": "portalmodexpanded:block/p1_fizzler_back",
+		"3": "portalmodexpanded:block/p1_fizzler_field_top_left",
+		"4": "portalmodexpanded:block/p1_fizzler_field_top_right",
+		"particle": "portalmodexpanded:block/p1_fizzler_case_top"
 	},
 	"elements": [
 		{

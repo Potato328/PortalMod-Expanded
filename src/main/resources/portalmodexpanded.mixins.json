@@ -7,7 +7,9 @@
           "TileEntityTypeInitMixin"
   ],
   "client": [
-    "client.TileEntityRenderDispatcherMixin"
+    "client.TileEntityRenderDispatcherMixin",
+    "client.CreativeScreenMixin",
+    "client.ContainerScreenMixin"
   ],
   "minVersion": "0.8"
 }

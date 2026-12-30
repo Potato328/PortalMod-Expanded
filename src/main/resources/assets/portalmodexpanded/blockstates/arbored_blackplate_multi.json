@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "": [
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_multi_1"},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_multi_2"},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_multi_3"},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_multi_4"},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_multi_5"},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_multi_6"},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_multi_7"},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_multi_8"},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_multi_9"},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_multi_10"},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_multi_11"},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_multi_12"},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_multi_13"},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_multi_14"},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_multi_15"},
+      {"model": "portalmodexpanded:block/arbored/arbored_blackplate_multi_16"}
+    ]
+  }
+}

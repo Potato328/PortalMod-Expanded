@@ -1,10 +1,10 @@
 {
 	"format_version": "1.9.0",
 	"textures": {
-		"0": "portalmodexpanded:block/eroded/p1_fizzler_case_bottom",
-		"1": "portalmodexpanded:block/eroded/p1_fizzler_lights",
-		"2": "portalmodexpanded:block/eroded/p1_fizzler_back",
-		"particle": "portalmodexpanded:block/eroded/p1_fizzler_case_bottom"
+		"0": "portalmodexpanded:block/p1_fizzler_case_bottom",
+		"1": "portalmodexpanded:block/p1_fizzler_lights",
+		"2": "portalmodexpanded:block/p1_fizzler_back",
+		"particle": "portalmodexpanded:block/p1_fizzler_case_bottom"
 	},
 	"elements": [
 		{

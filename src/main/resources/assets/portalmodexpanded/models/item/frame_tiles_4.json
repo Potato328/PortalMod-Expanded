@@ -1,10 +1,10 @@
 {
   "parent": "block/thin_block",
   "textures": {
-    "tile1": "portalmodexpanded:block/dirty/tile1",
-    "tile2": "portalmodexpanded:block/dirty/tile1",
-    "tile3": "portalmodexpanded:block/dirty/tile1",
-    "tile4": "portalmodexpanded:block/dirty/tile1",
+    "tile1": "portalmodexpanded:block/tile1",
+    "tile2": "portalmodexpanded:block/tile1",
+    "tile3": "portalmodexpanded:block/tile1",
+    "tile4": "portalmodexpanded:block/tile1",
     "base": "portalmod:block/iron_frame",
     "inner": "portalmodexpanded:block/empty",
     "particle": "#base"

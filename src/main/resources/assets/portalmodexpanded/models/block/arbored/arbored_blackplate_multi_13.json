@@ -1,0 +1,17 @@
+{
+  "parent": "minecraft:block/block",
+  "loader": "apertureprops:multi_panel",
+  "textures": {
+    "particle": "portalmodexpanded:block/arbored_blackplate_single_13",
+    "side": "portalmodexpanded:block/arbored_blackplate_single_13",
+    "top": "portalmodexpanded:block/arbored_blackplate_top_1",
+    "bottom": "portalmodexpanded:block/arbored_blackplate_bottom_1",
+    "side_1x2": "portalmodexpanded:block/arbored_blackplate_double_7",
+    "side_2x2": "portalmodexpanded:block/arbored_blackplate_2x2_7",
+    "top_2x2": "portalmodexpanded:block/arbored_blackplate_2x2_7",
+    "bottom_2x2": "portalmodexpanded:block/arbored_blackplate_2x2_7",
+    "side_4x4": "portalmodexpanded:block/arbored_blackplate_large_1",
+    "top_4x4": "portalmodexpanded:block/arbored_blackplate_large_1",
+    "bottom_4x4": "portalmodexpanded:block/arbored_blackplate_large_1"
+  }
+}
